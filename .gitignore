@@ -30,3 +30,6 @@ Thumbs.db
 
 # CKAN metadata locali (se li generi)
 *.ckan
+
+# release zip config for 000_MASTER/tools/make_release.py (local)
+release.json
