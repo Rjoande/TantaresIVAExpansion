@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.1
+## v1.0.1
 
 ### Tantares and Virgo capsules
 - Cabin bags moved away from the heads of the two side crew members, and made symmetrical; the bag behind the commander's seat is gone.
@@ -13,7 +13,7 @@
 ### Parts and patches
 - With HullCameraVDS, the Tantares docking ports get a docking camera (male ports: past the probe tip, like the MAS camera).
 
-## 1.0.0
+## v1.0.0
 
 ### Tantares and Virgo capsules
 - **Sirius** (analog) rebuilt after the Soyuz-T/TM console: system pushbuttons, alarm lamps, counters, Globus, clock and a voltmeter showing a silver-zinc cell.
@@ -45,8 +45,8 @@
 ### License
 - The prop configs in `props/TIE_ASET` are adapted from ASET Props and released under CC BY-NC-SA 3.0; the rest of the mod stays MIT.
 
-## 0.9.1
+## v0.9.1
 - Bugfix release.
 
-## 0.9.0
+## v0.9.0
 - First release.
