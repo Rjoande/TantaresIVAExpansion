@@ -8,4 +8,5 @@ Planned changes. Nothing here is a promise: order and scope may change.
 
 ## Later
 
-- Nothing planned.
+### Added
+- TKS: new IVAs for the VA capsule and the FGB modules, with FreeIVA hatches.
