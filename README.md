@@ -3,8 +3,6 @@
 [![CKAN](https://img.shields.io/badge/CKAN-indexed-3fa34d?labelColor=1b2130)](https://github.com/KSP-CKAN/CKAN-meta/tree/master/TantaresIVAExpansion)
 [![Version](https://img.shields.io/github/v/release/Rjoande/TantaresIVAExpansion?include_prereleases&label=version&labelColor=1b2130&color=f2a541)](https://github.com/Rjoande/TantaresIVAExpansion/releases)
 
-# Tantares IVA Expansion
-
 A small expansion mod for Kerbal Space Program 1.12.x that adds realistic internal views (IVA) to the Soyuz, Progress, and some Mir/ISS modules from the popular [Tantares](https://github.com/Tantares/Tantares) mod.
 
 After years without any custom IVAs for Tantares, I decided to create and share my own.
