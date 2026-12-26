@@ -1,0 +1,10 @@
+The prop configs in this folder are adapted from "ASET Props" by Alexustas,
+licensed under CC BY-NC-SA 3.0:
+http://creativecommons.org/licenses/by-nc-sa/3.0/
+
+Changes: the RasterPropMonitor logic is replaced by MAS components, with new
+labels and functions; model nodes and transform names come from ASET Props.
+
+The adapted configs are licensed under a later version of the same license,
+CC BY-NC-SA 4.0 (full text in the LICENSE.txt of TantaresIVAExpansion).
+They reference ASET models and textures, which are not included.

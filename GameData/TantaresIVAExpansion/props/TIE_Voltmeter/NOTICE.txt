@@ -1,0 +1,8 @@
+voltmeter.dds is not covered by the license of Tantares IVA Expansion.
+
+It is the texture of the stock radar altimeter of Kerbal Space Program
+(Squad/Props/radarAltitude) with the dial repainted by Rjoande as a voltmeter;
+the same file is used by RealBattery. The original texture belongs to the
+owners of Kerbal Space Program.
+
+The model is not included: the prop uses the one in the game.

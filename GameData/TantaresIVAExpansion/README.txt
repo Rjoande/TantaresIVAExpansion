@@ -23,6 +23,7 @@ Optional (Mir/ROS modules): HabTech2, Station Parts Expansion Redux (IVAs only).
 INSTALLATION
 ------------
 Copy the TantaresIVAExpansion folder into your GameData folder.
+When updating by hand, delete the old TantaresIVAExpansion folder first.
 
 LINKS
 -----
@@ -62,9 +63,19 @@ uploading: a nickname is fine. Files are deleted once the issue is closed.
 
 LICENSE
 -------
-MIT, except the prop configs in props/TIE_ASET, adapted from ASET Props
-by Alexustas: CC BY-NC-SA 3.0 (see props/TIE_ASET/LICENSE.txt).
-Voltmeter face from RealBattery (MIT).
+CC BY-NC-SA 4.0 (full text in LICENSE.txt), except:
+- props/TIE_MAS, adapted from MOARdV Avionics Systems by MOARdV:
+  CC BY-SA 4.0 (see the LICENSE.txt in that folder);
+- props/TIE_Voltmeter/voltmeter.dds, a repainted stock texture: not covered
+  (see the NOTICE.txt in that folder).
+The props in props/TIE_ASET are adapted from ASET Props by Alexustas.
+Other credits are in NOTICE.txt.
+
 Models and props of Tantares (Beale), ASET Props (Alexustas), MAS (MOARdV),
 FreeIVA, HabTech2 (Benjee10) and Station Parts Expansion Redux (Nertea)
 are referenced, not included: all rights belong to their authors.
+
+Kerbal Space Program, the Kerbals and all related characters, names, marks
+and settings belong to their respective owners. They appear here as fan
+content and are not covered by this license. This project is not affiliated
+with or endorsed by the owners of Kerbal Space Program.
