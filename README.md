@@ -1,4 +1,7 @@
-# Tantares IVA Expansion
+![Tantares IVA Expansion](https://rjoande.github.io/headers/tantares-iva.jpg)
+
+[![CKAN](https://img.shields.io/badge/CKAN-indexed-3fa34d?labelColor=1b2130)](https://github.com/KSP-CKAN/CKAN-meta/tree/master/TantaresIVAExpansion)
+[![Version](https://img.shields.io/github/v/release/Rjoande/TantaresIVAExpansion?include_prereleases&label=version&labelColor=1b2130&color=f2a541)](https://github.com/Rjoande/TantaresIVAExpansion/releases)
 
 A small expansion mod for Kerbal Space Program 1.12.x that adds realistic internal views (IVA) to the Soyuz, Progress, and some Mir/ISS modules from the popular [Tantares](https://github.com/Tantares/Tantares) mod.
 
@@ -77,12 +80,23 @@ a nickname is fine. Files are deleted once the issue is closed.
 
 ## License
 
-[MIT License](https://opensource.org/license/mit), except the prop configs in `GameData/TantaresIVAExpansion/props/TIE_ASET/`,
-which are adapted from ASET Props by Alexustas and released under
-[CC BY-NC-SA 3.0](http://creativecommons.org/licenses/by-nc-sa/3.0/) (see the `LICENSE.txt` in that folder).
+[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), with these exceptions:
 
-The voltmeter face is taken from [RealBattery](https://github.com/Rjoande/RealBattery) (MIT).
+| Material | License | Author |
+|---|---|---|
+| Everything not listed below | CC BY-NC-SA 4.0 | Rjoande |
+| `props/TIE_ASET/`, adapted from ASET Props | CC BY-NC-SA 4.0 (original: 3.0) | Alexustas, Rjoande |
+| `props/TIE_MAS/`, adapted from MOARdV Avionics Systems | CC BY-SA 4.0 | MOARdV, Rjoande |
+| `props/TIE_Voltmeter/voltmeter.dds`, repainted stock texture | Not covered | Owners of KSP, Rjoande |
+
+Folders are inside `GameData/TantaresIVAExpansion/`; full texts and credits are in its `LICENSE.txt` and `NOTICE.txt`.
+Versions up to 1.0.1 keep the license they were released with.
+
 This mod references, without including them, models and props from Tantares (Beale), ASET Props (Alexustas),
 MAS (MOARdV), FreeIVA, HabTech2 (Benjee10) and Station Parts Expansion Redux (Nertea):
 all rights belong to their respective authors.
 
+Kerbal Space Program, the Kerbals and all related characters, names, marks
+and settings belong to their respective owners. They appear here as fan
+content and are not covered by this license. This project is not affiliated
+with or endorsed by the owners of Kerbal Space Program.

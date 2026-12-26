@@ -1,5 +1,14 @@
 # Changelog
 
+## v1.0.2
+
+### Changed
+- The mod is now released under CC BY-NC-SA 4.0 instead of MIT; exceptions are listed in the README.
+- When updating by hand, delete the old `TantaresIVAExpansion` folder first: some prop files have moved.
+
+### Fixed
+- Props adapted from MOARdV Avionics Systems now credit MOARdV and carry their original license, CC BY-SA 4.0.
+
 ## v1.0.1
 
 ### Tantares and Virgo capsules
