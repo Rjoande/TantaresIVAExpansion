@@ -1,6 +1,6 @@
 # Changelog
 
-## [Unreleased]
+## v1.0.2
 
 ### Changed
 - The mod is now released under CC BY-NC-SA 4.0 instead of MIT; exceptions are listed in the README.
