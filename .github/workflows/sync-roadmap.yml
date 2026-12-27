@@ -1,0 +1,60 @@
+# Keeps ROADMAP.md and CHANGELOG.md on the default branch identical to dev.
+#
+# Both are edited on dev only (000_MASTER standard-mod §4.3): an item done on dev
+# moves from the roadmap to [Unreleased] in the changelog in the same commit, so
+# the two travel together. On every push to dev that changes either, this
+# workflow copies them to the default branch (main, or master) with a commit by
+# github-actions[bot] that touches only these files.
+#
+# Same file in every repo: the default branch is read from the repository.
+# Source: E:\Giochi\KSP\Mods\000_MASTER\tools\github-workflows\sync-roadmap.yml
+# (do not edit the copy in a mod repo: ask 000_MASTER).
+
+name: Sync roadmap and changelog
+
+on:
+  push:
+    branches: [dev]
+    paths:
+      - ROADMAP.md
+      - CHANGELOG.md
+      - .github/workflows/sync-roadmap.yml   # first push: aligns the copies at once
+  workflow_dispatch:   # manual run: available only once this file is on the default branch
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-roadmap
+  cancel-in-progress: false
+
+env:
+  FILES: ROADMAP.md CHANGELOG.md   # space-separated list of files copied from dev
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the default branch
+        uses: actions/checkout@v7   # Node.js 24 (v4 ran on the deprecated Node.js 20)
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+
+      - name: Copy the files from dev
+        env:
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          set -euo pipefail
+          git fetch --depth=1 origin dev
+          for f in $FILES; do
+            git show "origin/dev:$f" > "$f"
+            git add -- "$f"
+          done
+          if git diff --cached --quiet; then
+            echo "Already in sync with dev: nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Sync $FILES from dev ($(git rev-parse --short origin/dev))"
+          git push origin "HEAD:$DEFAULT_BRANCH"
